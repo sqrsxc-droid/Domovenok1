@@ -1,0 +1,41 @@
+{
+  "storeName": "Домовёнок",
+  "categories": [
+    {
+      "id": "cat_01",
+      "name": "Мебель",
+      "products": [
+        { "id": "pr_001", "name": "Обеденный стол", "price": 250.00, "stock": 10, "description": "Дуб, 120x80 см" },
+        { "id": "pr_002", "name": "Стул деревянный", "price": 80.00, "stock": 25, "description": "Бук, с мягкой подушкой" },
+        { "id": "pr_003", "name": "Шкаф-купе", "price": 450.00, "stock": 5, "description": "Трёхдверный, зеркальный" }
+      ]
+    },
+    {
+      "id": "cat_02",
+      "name": "Текстиль",
+      "products": [
+        { "id": "pr_004", "name": "Подушка декоративная", "price": 30.00, "stock": 40, "description": "40x40 см, хлопок" },
+        { "id": "pr_005", "name": "Плед шерстяной", "price": 60.00, "stock": 15, "description": "150x200 см, серая клетка" },
+        { "id": "pr_006", "name": "Скатерть льняная", "price": 45.00, "stock": 20, "description": "140x220 см" }
+      ]
+    },
+    {
+      "id": "cat_03",
+      "name": "Посуда",
+      "products": [
+        { "id": "pr_007", "name": "Набор тарелок", "price": 35.00, "stock": 30, "description": "6 шт, фарфор" },
+        { "id": "pr_008", "name": "Кружка керамическая", "price": 12.00, "stock": 50, "description": "300 мл, с рисунком" },
+        { "id": "pr_009", "name": "Кастрюля с крышкой", "price": 55.00, "stock": 12, "description": "4 л, нержавеющая сталь" }
+      ]
+    },
+    {
+      "id": "cat_04",
+      "name": "Декор",
+      "products": [
+        { "id": "pr_010", "name": "Ваза стеклянная", "price": 25.00, "stock": 18, "description": "Высота 30 см" },
+        { "id": "pr_011", "name": "Свечи ароматические", "price": 15.00, "stock": 60, "description": "Набор 3 шт, лаванда" },
+        { "id": "pr_012", "name": "Картина модульная", "price": 90.00, "stock": 8, "description": "3 части, пейзаж" }
+      ]
+    }
+  ]
+}
